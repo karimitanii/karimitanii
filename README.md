@@ -52,7 +52,7 @@
   </tr>
   <tr>
     <td align="center"><b>☁️ Cloud & DevOps</b></td>
-    <td><img src="assets/cloud-devops.svg" alt="AWS, Azure, Docker, Kubernetes, Red Hat, Linux, OpenShift"/></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,redhat,linux&theme=dark"/></td>
   </tr>
 </table>
 
