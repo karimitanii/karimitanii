@@ -48,7 +48,7 @@
   </tr>
   <tr>
     <td align="center"><b>🗄️ Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase&theme=dark"/></td>
+    <td><img src="assets/databases.svg" alt="PostgreSQL, MongoDB, MySQL, Supabase, Qdrant"/></td>
   </tr>
   <tr>
     <td align="center"><b>☁️ Cloud & DevOps</b></td>
